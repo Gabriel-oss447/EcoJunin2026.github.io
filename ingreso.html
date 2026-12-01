@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ingreso | EcoJunín</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="marca" href="index.html">🌿 EcoJunín</a>
+      <ul><li><a href="index.html">Inicio</a></li><li><a href="reportar.html">Reportar</a></li><li data-privado><a href="quiz.html">Quiz</a></li><li><a href="contenidos.html">Aprende</a></li><li data-privado><a href="seguimiento.html">Seguimiento</a></li></ul>
+      <ul id="nav-cuenta"><li><a class="activo" href="ingreso.html">Administrador</a></li></ul>
+    </nav>
+  </header>
+  <div class="contenedor">
+    <main>
+      <section>
+        <article class="login">
+          <h1>Ingreso de administrador</h1>
+          <p>Escribe tu usuario y contraseña para entrar al panel de reportes y del quiz.</p>
+          <form id="form-login">
+            <label for="usuario">Usuario</label><input id="usuario" autocomplete="username" required />
+            <label for="clave">Contraseña</label><input type="password" id="clave" autocomplete="current-password" required />
+            <p id="error" class="error" hidden>Usuario o contraseña incorrectos. Revisa los datos e inténtalo de nuevo.</p>
+            <button type="submit">Ingresar al panel</button>
+          </form>
+        </article>
+      </section>
+    </main>
+    <aside>
+      <article>
+        <h1>Zona del administrador</h1>
+        <p>Desde la bandeja municipal verás los reportes de tu jurisdicción, los evaluarás hasta finalizarlos y podrás agregar preguntas al quiz.</p>
+      </article>
+    </aside>
+  </div>
+  <footer><b>EcoJunín</b> · Región Junín, Perú</footer>
+  <script src="js/datos.js"></script>
+  <script src="js/ingreso.js"></script>
+</body>
+</html>

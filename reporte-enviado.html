@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reporte enviado | EcoJunín</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="marca" href="index.html">🌿 EcoJunín</a>
+      <ul><li><a href="index.html">Inicio</a></li><li><a class="activo" href="reportar.html">Reportar</a></li><li data-privado><a href="quiz.html">Quiz</a></li><li><a href="contenidos.html">Aprende</a></li><li data-privado><a href="seguimiento.html">Seguimiento</a></li></ul>
+      <ul id="nav-cuenta"><li><a href="ingreso.html">Administrador</a></li></ul>
+    </nav>
+  </header>
+  <div class="contenedor">
+    <main>
+      <section>
+        <article class="exito">
+          <div class="check" aria-hidden="true">✓</div>
+          <h1>¡Reporte enviado con éxito!</h1>
+          <p id="linea-codigo">La municipalidad recibió tu reporte.</p>
+          <h3 style="margin-top:16px">¿Qué sigue ahora?</h3>
+          <ul class="curiosos">
+            <li>La municipalidad revisará tu reporte.</li>
+            <li>Si necesita más datos, te lo pedirá en Seguimiento.</li>
+            <li>Cuando termine la atención, verás el estado Finalizado.</li>
+          </ul>
+          <div class="acciones-fin">
+            <a id="ver-seguimiento" href="seguimiento.html"><button type="button">Ver seguimiento</button></a>
+            <a href="index.html"><button type="button" class="claro">Volver al inicio</button></a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <aside>
+      <article>
+        <h1>Naturaleza de Junín</h1>
+        <div id="galeria"></div>
+      </article>
+    </aside>
+  </div>
+  <footer><b>EcoJunín</b> · Aplicación educativa y de reporte ambiental · Región Junín, Perú · Análisis y Diseño de Software 2026</footer>
+  <script src="js/datos.js"></script>
+  <script src="js/reporte-enviado.js"></script>
+</body>
+</html>

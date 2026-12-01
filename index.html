@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoJunín | Educación y reporte ambiental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="marca" href="index.html">🌿 EcoJunín</a>
+      <ul><li><a class="activo" href="index.html">Inicio</a></li><li><a href="reportar.html">Reportar</a></li><li data-privado><a href="quiz.html">Quiz</a></li><li><a href="contenidos.html">Aprende</a></li><li data-privado><a href="seguimiento.html">Seguimiento</a></li></ul>
+      <ul id="nav-cuenta"><li><a href="ingreso.html">Administrador</a></li></ul>
+    </nav>
+  </header>
+  <div class="contenedor">
+    <main>
+      <section>
+        <article class="hero">
+          <h1>Cuidar Chilca, Huancayo y todo Junín empieza por informarnos</h1>
+          <p>EcoJunín es una aplicación educativa y de reporte ambiental: aprendes sobre la gestión de residuos, pones a prueba lo aprendido y avisas dónde hay contaminación para que la municipalidad la atienda.</p>
+          <ul class="datos">
+            <li><strong id="temp">--</strong><small id="clima">Temperatura actual en Huancayo</small></li>
+            <li><strong>271 mil t</strong><small>de residuos municipales al año en Junín (2020)</small></li>
+            <li><strong>12,5 %</strong><small>dispuesto de forma adecuada</small></li>
+            <li><strong>ODS 13</strong><small>Acción por el Clima</small></li>
+          </ul>
+        </article>
+
+        <article>
+          <h1>¿Qué pasa con los residuos en Junín?</h1>
+          <p>En Huancayo y Chilca persiste una débil cultura ciudadana en la gestión de residuos sólidos, y esa brecha favorece botaderos informales y basura en las vías públicas. Los residuos también llegan a los ríos: el OEFA denunció la mala disposición en los botaderos «El Edén» y «Agua de las Vírgenes», a orillas del río Mantaro, y la ANA identificó botaderos y vertimientos como fuentes de contaminación en esa cuenca.</p>
+          <h3 style="margin:14px 0 6px">Datos para tener en cuenta</h3>
+          <ul class="curiosos">
+            <li>El OEFA recomendó desde 2011 construir una planta de tratamiento de residuos en Huancayo.</li>
+            <li>El botadero El Porvenir, en El Tambo, tendría una capacidad remanente de unos dos meses.</li>
+            <li>Reducir, reutilizar y reciclar (las 3R) disminuye lo que termina en un botadero.</li>
+            <li>Los restos de frutas y verduras pueden convertirse en abono mediante compostaje.</li>
+            <li>Quemar basura libera humo y gases que dañan el aire y la salud.</li>
+          </ul>
+        </article>
+
+        <article id="explora">
+          <h1>Explora y actúa</h1>
+          <div class="explora">
+            <a class="tile" href="contenidos.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5C4.5 4 8 4 12 6c4-2 7.5-2 10-.5V19c-2.5-1.5-6-1.5-10 .5-4-2-7.5-2-10-.5z"/><path d="M12 6v13.5"/></svg>
+              <strong>Contenidos Educativos</strong><small id="n-lecciones">12 lecciones</small>
+            </a>
+            <a class="tile" href="contenidos.html#planes">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.300 8-8 9-4.700-1-8-4.500-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg>
+              <strong>Planes de Prevención</strong><small>Prepárate y cuida</small>
+            </a>
+            <a class="tile" href="quiz.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+              <strong>Quizzes Ambientales</strong><small>Aprende jugando</small>
+            </a>
+            <a class="tile" href="reportar.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.200-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>
+              <strong>Reportar Incidencia</strong><small>Tu entorno importa</small>
+            </a>
+          </div>
+        </article>
+
+        <article id="reportes">
+          <h1>Reportes ciudadanos de contaminación</h1>
+          <p>Zonas de Junín reportadas por la comunidad. Solo se muestra el nombre de pila.</p>
+          <div id="lista-reportes" class="reportes" style="margin-top:14px"></div>
+        </article>
+      
+      </section>
+    </main>
+    <aside>
+      <article>
+        <h1>Naturaleza de Junín</h1>
+        <div id="galeria"></div>
+      </article>
+      <article>
+        <h1>Participa</h1>
+        <p>Avisa dónde hay contaminación o pon a prueba lo que aprendiste.</p>
+        <div class="acciones">
+          <a href="reportar.html"><button type="button">Reportar contaminación</button></a>
+          <a href="quiz.html"><button type="button" class="claro">Desarrollar quiz</button></a>
+        </div>
+      </article>
+    </aside>
+  </div>
+  <footer><b>EcoJunín</b> · Aplicación educativa y de reporte ambiental · Región Junín, Perú · Análisis y Diseño de Software 2026</footer>
+  <script src="js/datos.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

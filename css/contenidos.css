@@ -1,0 +1,27 @@
+/* contenidos.css → solo la página de contenidos educativos */
+.vista{display:flex;flex-direction:column;gap:24px}
+.kicker{font-size:.78rem;font-weight:700;color:var(--hoja)}
+.destacada{background:var(--musgo);border-radius:18px;padding:22px;position:relative;margin-top:16px}
+.destacada h2{font-size:1.7rem;margin:6px 0 10px;max-width:11ch}
+.destacada p{max-width:34ch}
+.destacada svg.hoja{position:absolute;right:22px;top:26px;width:54px;height:54px;stroke:var(--hoja);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.destacada button{width:100%;margin-top:16px;padding:13px}
+.aprenderas{list-style:none}
+.aprenderas li{display:flex;gap:16px;align-items:flex-start;padding:10px 0}
+.aprenderas .n{color:var(--hoja);font-size:.9rem;padding-top:2px}
+.nota-lee{background:var(--fondo);border-radius:14px;padding:14px 16px;margin-top:12px;color:var(--bosque)}
+.lecciones{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:6px}
+.leccion-card,.plan{display:flex;flex-direction:column;gap:6px;background:var(--fondo);border:2px solid transparent;border-radius:14px;padding:16px;text-decoration:none;color:var(--texto);transition:.2s}
+.leccion-card:hover{background:var(--musgo);border-color:var(--lima)}
+.leccion-card strong{font:700 1.05rem "Bitter",serif;line-height:1.25}
+.leccion-card small{color:#56705e}
+.plan h3{font-size:1.05rem}
+/* lección abierta */
+.volver{color:var(--hoja);font-weight:700;text-decoration:none}
+.volver:hover{text-decoration:underline}
+.paso-card{background:var(--fondo);border-radius:14px;padding:16px;margin:12px 0}
+.paso-card h3{font-size:1.02rem;margin-bottom:4px}
+.paso-card h3 span{color:var(--hoja);margin-right:10px}
+.recuerda{background:var(--musgo);border-radius:14px;padding:14px 16px;margin:14px 0}
+.centro{text-align:center;color:#56705e}
+.nav-lec{display:flex;justify-content:space-between;gap:10px;margin-top:18px}

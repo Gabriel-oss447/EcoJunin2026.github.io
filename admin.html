@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel admin | EcoJunín</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="marca" href="index.html">🌿 EcoJunín</a>
+      <ul>
+        <li><a class="activo" href="admin.html">Panel admin</a></li>
+        <li><a href="index.html">Ver la web</a></li>
+      </ul>
+      <ul><li><button type="button" id="btn-salir" class="claro">Cerrar sesión</button></li></ul>
+    </nav>
+  </header>
+  <div class="contenedor">
+    <main>
+      <section>
+        <article class="resumen">
+          <div class="dato"><span>Reportes recibidos</span><strong id="n-total">0</strong></div>
+          <div class="dato"><span>Reportes atendidos</span><strong id="n-atendidos">0</strong></div>
+          <div class="dato"><span>Reportes por atender</span><strong id="n-pendientes">0</strong></div>
+          <div class="dato"><span>Reportes rechazados</span><strong id="n-rechazados">0</strong></div>
+        </article>
+
+        <article>
+          <div class="cab-bandeja">
+            <h1 id="titulo-bandeja">Bandeja municipal</h1>
+            <span class="rol">Personal municipal</span>
+          </div>
+          <form id="form-filtros" class="filtros">
+            <div><label for="f-estado">Estado</label><select id="f-estado"></select></div>
+            <div><label for="f-categoria">Categoría</label><select id="f-categoria"></select></div>
+            <div><label for="f-desde">Desde</label><input type="date" id="f-desde" /></div>
+            <div><label for="f-hasta">Hasta</label><input type="date" id="f-hasta" /></div>
+            <button type="submit">Aplicar filtros</button>
+          </form>
+          <h3 id="jurisdiccion">Reportes de mi jurisdicción</h3>
+          <div class="scroll">
+            <table>
+              <thead><tr><th>Código</th><th>Categoría</th><th>Ciudadano</th><th>Estado</th><th>Días</th><th>Acción</th></tr></thead>
+              <tbody id="tabla-reportes"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article>
+          <h1>Detalle del quiz</h1>
+          <p id="n-preguntas"></p>
+          <div class="scroll">
+            <table>
+              <thead><tr><th>N°</th><th>Pregunta</th><th>Respuesta correcta</th><th>Acción</th></tr></thead>
+              <tbody id="tabla-quiz"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <article>
+        <h1>Agregar pregunta al quiz</h1>
+        <form id="form-pregunta">
+          <label for="q-enunciado">Pregunta</label><textarea id="q-enunciado" rows="2" maxlength="300" required></textarea>
+          <label for="q-imagen">Enlace de imagen (opcional)</label><input type="url" id="q-imagen" placeholder="https://..." />
+          <label for="q-o0">Opción A</label><input id="q-o0" required />
+          <label for="q-o1">Opción B</label><input id="q-o1" required />
+          <label for="q-o2">Opción C</label><input id="q-o2" required />
+          <label for="q-o3">Opción D</label><input id="q-o3" required />
+          <label for="q-correcta">Respuesta correcta</label>
+          <select id="q-correcta"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select>
+          <label for="q-retro">¿Por qué es la correcta?</label><textarea id="q-retro" rows="2" maxlength="300" required></textarea>
+          <button type="submit">Guardar pregunta</button>
+        </form>
+      </article>
+    </aside>
+  </div>
+
+  <dialog id="detalle"></dialog>
+  <footer><b>EcoJunín</b> · Panel interno · Solo personal autorizado</footer>
+  <script src="js/datos.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

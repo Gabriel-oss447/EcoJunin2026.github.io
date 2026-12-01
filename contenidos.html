@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contenidos educativos | EcoJunín</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/contenidos.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="marca" href="index.html">🌿 EcoJunín</a>
+      <ul><li><a href="index.html">Inicio</a></li><li><a href="reportar.html">Reportar</a></li><li data-privado><a href="quiz.html">Quiz</a></li><li><a class="activo" href="contenidos.html">Aprende</a></li><li data-privado><a href="seguimiento.html">Seguimiento</a></li></ul>
+      <ul id="nav-cuenta"><li><a href="ingreso.html">Administrador</a></li></ul>
+    </nav>
+  </header>
+  <div class="contenedor">
+    <main>
+      <section>
+        <!-- Vista 1: lista de contenidos -->
+        <div id="vista-lista" class="vista">
+          <article>
+            <h1>Aprende, aplica y cuida tu entorno.</h1>
+            <p>Ideas sencillas para hacer del cuidado ambiental un hábito diario.</p>
+            <div id="destacada" class="destacada"></div>
+          </article>
+          <article>
+            <h1>Lo que aprenderás</h1>
+            <ul id="aprenderas" class="aprenderas"></ul>
+            <p class="nota-lee"><b>Lee primero, practica después.</b><br>Al terminar la lección, podrás poner a prueba lo aprendido en el quiz ambiental.</p>
+          </article>
+          <article>
+            <h1>Todas las lecciones</h1>
+            <div id="todas" class="lecciones"></div>
+          </article>
+          <article id="planes">
+            <h1>Planes de prevención</h1>
+            <p>Prepárate y cuida: acciones simples para cada lugar donde vives.</p>
+            <div class="lecciones" style="margin-top:14px">
+              <div class="plan"><h3>En casa</h3><ul class="curiosos"><li>Separa los residuos desde el origen.</li><li>Composta los restos orgánicos.</li><li>Guarda aparte pilas y medicinas.</li></ul></div>
+              <div class="plan"><h3>En el barrio</h3><ul class="curiosos"><li>Respeta los horarios del recojo.</li><li>No dejes basura en las esquinas.</li><li>Organiza una limpieza con tus vecinos.</li></ul></div>
+              <div class="plan"><h3>Cerca del río</h3><ul class="curiosos"><li>No arrojes residuos a la ribera ni al cauce.</li><li>No quemes basura.</li><li>Reporta los residuos que veas en el río.</li></ul></div>
+              <div class="plan"><h3>Si ves un foco de basura</h3><ul class="curiosos"><li>Toma una foto desde un lugar seguro.</li><li>Repórtalo con ubicación y descripción.</li><li>Sigue su avance con tu código.</li></ul></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Vista 2: una lección -->
+        <div id="vista-leccion" class="vista" hidden>
+          <article id="leccion"></article>
+        </div>
+      </section>
+    </main>
+    <aside>
+      <article>
+        <h1>Naturaleza de Junín</h1>
+        <div id="galeria"></div>
+      </article>
+      <article>
+        <h1>Participa</h1>
+        <p>Después de leer, pon a prueba lo que aprendiste o avisa dónde hay contaminación.</p>
+        <div class="acciones">
+          <a href="quiz.html"><button type="button">Desarrollar quiz</button></a>
+          <a href="reportar.html"><button type="button" class="claro">Reportar contaminación</button></a>
+        </div>
+      </article>
+    </aside>
+  </div>
+  <footer><b>EcoJunín</b> · Aplicación educativa y de reporte ambiental · Región Junín, Perú · Análisis y Diseño de Software 2026</footer>
+  <script src="js/datos.js"></script>
+  <script src="js/contenidos.js"></script>
+</body>
+</html>

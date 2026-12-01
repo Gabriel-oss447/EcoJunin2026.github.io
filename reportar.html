@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reportar contaminación | EcoJunín</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="marca" href="index.html">🌿 EcoJunín</a>
+      <ul><li><a href="index.html">Inicio</a></li><li><a class="activo" href="reportar.html">Reportar</a></li><li data-privado><a href="quiz.html">Quiz</a></li><li><a href="contenidos.html">Aprende</a></li><li data-privado><a href="seguimiento.html">Seguimiento</a></li></ul>
+      <ul id="nav-cuenta"><li><a href="ingreso.html">Administrador</a></li></ul>
+    </nav>
+  </header>
+  <div class="contenedor">
+    <main>
+      <section>
+        <article>
+          <h1>Reportar contaminación</h1>
+          <p>Completa los datos, adjunta una foto y marca la ubicación. Tu reporte llegará a la municipalidad y, con tu cuenta, podrás seguir su avance.</p>
+<form id="form-reporte">
+          <label for="nombres">Nombres</label><input id="nombres" required maxlength="60" />
+          <label for="apellidos">Apellidos</label><input id="apellidos" required maxlength="60" />
+          <label for="fecha">Fecha del reporte</label><input id="fecha" readonly />
+          <label for="distrito">Distrito</label><select id="distrito" required></select>
+          <label for="categoria">Tipo de contaminación</label><select id="categoria" required></select>
+          <label for="zona">Zona o lugar</label><input id="zona" placeholder="Ej: Ribera del Mantaro, Chilca" required maxlength="120" />
+          <label for="foto">Foto de la contaminación</label><input type="file" id="foto" accept="image/*" required />
+          <img id="vista" alt="" hidden style="margin-top:8px;border-radius:12px" />
+          <label for="coords">Ubicación (Google Maps)</label>
+          <input id="coords" placeholder="Pega coordenadas o enlace de Maps" required />
+          <button type="button" class="claro" id="btn-gps" style="margin-top:8px">📍 Usar mi ubicación</button>
+          <iframe id="mapa" title="Mapa de la ubicación" src="https://www.google.com/maps?q=-12.0903,-75.2090&output=embed" loading="lazy"></iframe>
+          <label for="descripcion">Descripción breve</label>
+          <textarea id="descripcion" rows="3" minlength="10" maxlength="500" required></textarea>
+          <label style="display:flex;gap:10px;align-items:flex-start;font-weight:600"><input type="checkbox" id="autoriza" checked style="width:auto;margin-top:5px" /> Autorizo que la municipalidad vea mi nombre en este reporte.</label>
+          <p id="msg-info" class="ok-msg" hidden></p>
+          <p id="msg-reporte" class="error" hidden></p>
+          <button type="submit">Enviar reporte</button>
+        </form>
+        </article>
+      </section>
+    </main>
+    <aside>
+      <article>
+        <h1>Naturaleza de Junín</h1>
+        <div id="galeria"></div>
+      </article>
+      <article>
+        <h1>Antes de reportar</h1>
+        <ul class="curiosos">
+          <li>Toma la foto desde un lugar seguro.</li>
+          <li>Indica la zona con una referencia clara.</li>
+          <li>Describe qué ves: basura, humo, residuos en el río.</li>
+          <li>Puedes llenar el formulario sin cuenta; al enviarlo te pediremos iniciar sesión o crear una, y no pierdes lo escrito.</li>
+        </ul>
+      </article>
+    </aside>
+  </div>
+  <footer><b>EcoJunín</b> · Aplicación educativa y de reporte ambiental · Región Junín, Perú · Análisis y Diseño de Software 2026</footer>
+  <script src="js/datos.js"></script>
+  <script src="js/reportar.js"></script>
+</body>
+</html>

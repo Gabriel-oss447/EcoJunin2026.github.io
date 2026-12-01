@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis reportes – Seguimiento | EcoJunín</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/seguimiento.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="marca" href="index.html">🌿 EcoJunín</a>
+      <ul><li><a href="index.html">Inicio</a></li><li><a href="reportar.html">Reportar</a></li><li data-privado><a href="quiz.html">Quiz</a></li><li><a href="contenidos.html">Aprende</a></li><li data-privado><a class="activo" href="seguimiento.html">Seguimiento</a></li></ul>
+      <ul id="nav-cuenta"><li><a href="ingreso.html">Administrador</a></li></ul>
+    </nav>
+  </header>
+  <div class="contenedor">
+    <main>
+      <section>
+        <article>
+          <h1>Mis reportes – Seguimiento</h1>
+          <p>Mira en qué etapa va tu reporte. Aquí aparecen los reportes que enviaste con tu cuenta; también puedes buscar uno con su código.</p>
+          <form id="form-buscar">
+            <label for="codigo">Código del reporte</label>
+            <input id="codigo" placeholder="Ej: RA-2611-0001" maxlength="20" required />
+            <p id="msg-buscar" class="error" hidden></p>
+            <button type="submit">Consultar</button>
+          </form>
+          <h3 style="margin:18px 0 6px">Mis reportes</h3>
+          <div id="mis-reportes" class="mis-reportes"></div>
+        </article>
+
+        <article id="panel" hidden>
+          <h1 id="panel-titulo"></h1>
+          <ol id="pasos" class="pasos"></ol>
+          <p id="estado-actual" class="estado-actual"></p>
+          <div id="detalle-rep"></div>
+        </article>
+
+        <article id="completar" hidden>
+          <h1>Completar información solicitada (RF26)</h1>
+          <div class="obs-caja" id="obs-texto"></div>
+          <form id="form-completar">
+            <label for="c-info">Información adicional (opcional, hasta 500 caracteres)</label>
+            <textarea id="c-info" rows="3" maxlength="500" placeholder="Ej: El punto está junto al puente peatonal."></textarea>
+            <label>Fotografías adicionales (hasta completar 3)</label>
+            <div id="slots" class="slots"></div>
+            <input type="file" id="c-foto" accept="image/*" hidden />
+            <p id="msg-completar" class="error" hidden></p>
+            <div class="acciones-fin">
+              <button type="button" class="gris" id="c-cancelar">Cancelar</button>
+              <button type="submit">Reenviar</button>
+            </div>
+          </form>
+        </article>
+      </section>
+    </main>
+    <aside>
+      <article>
+        <h1>Naturaleza de Junín</h1>
+        <div id="galeria"></div>
+      </article>
+      <article>
+        <h1>¿Qué significa cada estado?</h1>
+        <ul class="curiosos">
+          <li><b>Registrado:</b> tu reporte llegó a la municipalidad.</li>
+          <li><b>En evaluación:</b> el personal municipal lo revisa.</li>
+          <li><b>Observado:</b> falta información; puedes completarla aquí.</li>
+          <li><b>En atención:</b> fue validado y se está atendiendo.</li>
+          <li><b>Finalizado:</b> la atención concluyó.</li>
+          <li><b>Rechazado:</b> no procede, por ejemplo si ya fue reportado.</li>
+        </ul>
+      </article>
+    </aside>
+  </div>
+  <footer><b>EcoJunín</b> · Aplicación educativa y de reporte ambiental · Región Junín, Perú · Análisis y Diseño de Software 2026</footer>
+  <script src="js/datos.js"></script>
+  <script src="js/seguimiento.js"></script>
+</body>
+</html>
