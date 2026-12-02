@@ -3,13 +3,15 @@ const $ = (id) => document.getElementById(id);
 const cuenta = USUARIOS.find((u) => u.usuario === sessionStorage.getItem("amb_sesion"));
 if (!cuenta) { window.location.href = "ingreso.html"; throw new Error("Sin sesión"); }   // protección de la página
 
-$("titulo-bandeja").textContent = "Bandeja municipal – " + cuenta.entidad;
-$("jurisdiccion").textContent = "Reportes de mi jurisdicción (solo " + cuenta.distrito + ")";
+// La cuenta "admin" es la administración general; las cuentas municipales conservan su filtro por distrito.
+const esAdminGeneral = cuenta.usuario === "admin";
+$("titulo-bandeja").textContent = esAdminGeneral ? "Bandeja general – EcoJunín" : "Bandeja municipal – " + cuenta.entidad;
+$("jurisdiccion").textContent = esAdminGeneral ? "Reportes de todas las jurisdicciones" : "Reportes de mi jurisdicción (solo " + cuenta.distrito + ")";
 $("f-estado").innerHTML = `<option value="">Todos</option>` + ESTADOS.map((e) => `<option>${e}</option>`).join("");
 $("f-categoria").innerHTML = `<option value="">Todas</option>` + CATEGORIAS.map((c) => `<option>${c}</option>`).join("");
 
-// Solo se ven los reportes del distrito de la cuenta. SQL: vista v_bandeja_municipal WHERE id_municipalidad = ?
-const misReportes = () => getReportes().filter((r) => r.distrito === cuenta.distrito);
+// La administración general ve todos los reportes; cada cuenta municipal ve solo su distrito.
+const misReportes = () => getReportes().filter((r) => esAdminGeneral || r.distrito === cuenta.distrito);
 const ciudadano = (r) => r.autoriza ? `${esc(r.nombres.trim()[0] || "")}. ${esc(r.apellidos.trim().split(" ")[0])} (autorizado)` : "Identidad reservada";
 
 // SQL: SELECT COUNT(*), SUM(estado='FINALIZADO'), SUM(estado='RECHAZADO') FROM reporte_ambiental WHERE ... (vista v_resumen_reportes)
@@ -56,7 +58,7 @@ function abrirDetalle(id) {
   }
   actual = r.id; fotoPost = "";
   pintarDetalle(r);
-  if (!$("detalle").open) $("detalle").showModal();
+  if (!("detalle").open) $("detalle").showModal();
 }
 
 function pintarDetalle(r) {
